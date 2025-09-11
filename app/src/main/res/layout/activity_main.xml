@@ -4,57 +4,64 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#11314D"
     tools:context=".MainActivity">
-
 
     <TextView
         android:id="@+id/flashcard_question"
-        android:elevation="5dp"
         android:layout_width="match_parent"
         android:layout_height="200dp"
-        android:gravity="center"
         android:background="@drawable/card_background"
-        android:text="Qui etait le roi batisseur du Grand Nord?"
-        android:textSize="40sp" />
+        android:elevation="5dp"
+        android:gravity="center"
+        android:text="Qui etait le grand roi batisseur du grand Nord?"
+        android:textSize="35sp" />
+
 
     <TextView
         android:id="@+id/flashcard_answer"
         android:layout_below="@id/flashcard_question"
+        android:elevation="5dp"
         android:layout_width="match_parent"
-        android:layout_height="200dp"
+        android:layout_height="wrap_content"
         android:gravity="center"
-        android:text="Henry Christophe."
         android:background="@drawable/solid_color_shape"
-        android:textColor="#77b5fe"
-        android:textSize="40sp" />
+        android:layout_marginTop="50dp"
+        android:text="Henry Christophe"
+        android:textSize="35sp" />
 
     <TextView
-
-        android:id="@+id/flashcard_ahnswer"
-        android:layout_below="@id/flashcard_question"
+        android:id="@+id/flashcard_answer1"
+        android:layout_below="@id/flashcard_answer"
+        android:elevation="5dp"
         android:layout_width="match_parent"
-        android:layout_height="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
         android:gravity="center"
-        android:text="Alexandre Petion."
-        android:textSize="40sp" />
+        android:background="#E00404"
+        android:text="Jean Jacques Dessalines"
+        android:textSize="35sp" />
+
+    <TextView
+        android:id="@+id/flashcard_answer3"
+        android:layout_below="@id/flashcard_answer1"
+        android:elevation="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:background="#E00404"
+        android:text="Jean-Pierre Boyer"
+        android:textSize="35sp" />
+
 
     <ImageView
-
-        android:layout_width="match_parent"
-        android:layout_height="200dp"
-        android:src="@drawable/card_background" />
-
-    <Button
-        android:id="@+id/toggle_choice_visibility"
-        android:layout_width="10dp"
-        android:layout_height="wrap_content"
-        android:text="@string/button_text"
-        android:textColor="@color/button_text" />
-
-    <Button
+        android:id="@+id/image"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:background="@drawable/button_background"
-        android:text="Submit" />
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:src="@drawable/iconmonstr_plus_circle_filled" />
+
 
 </RelativeLayout>

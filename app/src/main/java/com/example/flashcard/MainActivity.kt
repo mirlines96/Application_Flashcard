@@ -1,5 +1,6 @@
 package com.example.flashcard
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -18,5 +19,19 @@ class MainActivity : AppCompatActivity() {
             flashcardQuestion.visibility = View.INVISIBLE
             flashcardAnswer.visibility = View.VISIBLE
         }
+        flashcardAnswer.setOnClickListener {
+            findViewById<View>(R.id.flashcard_answer).setBackgroundColor(
+                getResources().getColor(
+                    R.color.my_red,
+                    null
+                )
+            )
+        }
+        findViewById<View>(R.id.image).setOnClickListener {
+            val intent = Intent(this, MainActivity2::class.java)
+            startActivity(intent)
+        }
     }
-}
+    }
+
+

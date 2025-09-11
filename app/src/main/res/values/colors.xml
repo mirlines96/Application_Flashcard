@@ -2,4 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="blue">#77b5fe</color>
-    findViewById<View>(R.id.myView).setBackgroundColor(getResources().getColor(R.color.my_red_color, null))>/
+    <color name="my_red">#ee0000</color>
+    <color name="my_green">#2ab553</color>
+</resources>
